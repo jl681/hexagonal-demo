@@ -4,6 +4,14 @@ This repository is a reference implementation of **Strict Domain-Driven Design (
 
 The primary goal of this project is to demonstrate how to keep the **Business Logic (Domain)** completely isolated from the **Framework (Infrastructure)**, ensuring long-term maintainability, testability, and independence from technology shifts.
 
+## 🎯 Project Goal: The Strictness Challenge
+The goal of this project is to answer "How do I do X in strict DDD?" without compromising.
+
+**Maintenance Cycle:**
+-   **Challenge:** Pick a typical "messy" requirement (e.g., reporting, 3rd party integrations).
+-   **Solve:** Implement via Ports & Adapters.
+-   **Reflect:** Update the documentation with the new pattern discovered during implementation.
+
 ## 🏗 Architectural Philosophy
 
 This project strictly enforces the **Dependency Rule**: *Dependencies must only point inwards.*
